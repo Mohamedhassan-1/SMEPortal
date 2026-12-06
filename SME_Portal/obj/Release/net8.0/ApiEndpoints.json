@@ -1,0 +1,638 @@
+[
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "ForgotPassword",
+    "RelativePath": "api/Authenticate/forgot-password",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SME_Portal.Dtos.User.ForgotPasswordDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "GetAllUnderWriter",
+    "RelativePath": "api/Authenticate/GetAllUnderWriter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "GetCustomerById",
+    "RelativePath": "api/Authenticate/GetCustomerById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "Login",
+    "RelativePath": "api/Authenticate/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "SME_Portal.Dtos.User.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "Logout",
+    "RelativePath": "api/Authenticate/Logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "Register",
+    "RelativePath": "api/Authenticate/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "SME_Portal.Dtos.User.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "ResetPassword",
+    "RelativePath": "api/Authenticate/reset-password",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SME_Portal.Dtos.User.ResetPasswordDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "SendCode",
+    "RelativePath": "api/Authenticate/SendCode",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SME_Portal.Dtos.User.GetCodeDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "UpdateUserInfo",
+    "RelativePath": "api/Authenticate/UpdateUserInfo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUpdate",
+        "Type": "SME_Portal.Dtos.User.UserUpdateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "VerifyUser",
+    "RelativePath": "api/Authenticate/VerifyUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "verifyUser",
+        "Type": "SME_Portal.Dtos.User.VerifyUserDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.AuthenticateController",
+    "Method": "ViewAllUsers",
+    "RelativePath": "api/Authenticate/ViewAllUsers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.CensusController",
+    "Method": "DownloadCensusList",
+    "RelativePath": "api/Census/DownloadCensusList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PolicyCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.CensusController",
+    "Method": "GetCensusList",
+    "RelativePath": "api/Census/GetCensusList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PolicyCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.ClientController",
+    "Method": "GetAll",
+    "RelativePath": "api/Client/GetAll",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.EndorsementController",
+    "Method": "AddEndorsement",
+    "RelativePath": "api/Endorsement/AddEndorsement",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PolicyCode",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.EndorsementController",
+    "Method": "AssignUnderWriterToEndrosment",
+    "RelativePath": "api/Endorsement/AssignUnderWriterToEndrosment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UserId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "EndorsementId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.EndorsementController",
+    "Method": "ChangeStatusOfEndorsement",
+    "RelativePath": "api/Endorsement/ChangeStatusOfEndorsement",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "EndorsementId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.EndorsementController",
+    "Method": "GetEndorsementDetails",
+    "RelativePath": "api/Endorsement/GetEndorsementDetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "EndorsementId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.EndorsementController",
+    "Method": "GetEndorsementRequests",
+    "RelativePath": "api/Endorsement/GetEndorsementRequests",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.EndorsementController",
+    "Method": "RemoveEndorsement",
+    "RelativePath": "api/Endorsement/RemoveEndorsement",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PolicyCode",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.EndorsementController",
+    "Method": "Resubmit",
+    "RelativePath": "api/Endorsement/Resubmit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "EndrosmentId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "EndorsementType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CensusFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.MessageController",
+    "Method": "GetAttachFile",
+    "RelativePath": "api/Message/GetAttachFile",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "MessageId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.MessageController",
+    "Method": "SendMessage",
+    "RelativePath": "api/Message/SendMessage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PolicyId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Message",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "isErrorCorrectionMessage",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "AttachFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.PolicyController",
+    "Method": "AddFilesInPolicy",
+    "RelativePath": "api/Policy/AddFilesInPolicy",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "policyId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "CensusFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "ConfirmedQuote",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "TradelicenceCopy",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "VATCertificate",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "COC",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.PolicyController",
+    "Method": "AddNewPolicyConfirmation",
+    "RelativePath": "api/Policy/AddNewPolicyConfirmation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "addNewPolicy",
+        "Type": "SME_Portal.Dtos.Policy.AddNewPolicyConfirmationDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.PolicyController",
+    "Method": "AssignUnderWriterToPolicy",
+    "RelativePath": "api/Policy/AssignUnderWriterToPolicy",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UserId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "policyId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.PolicyController",
+    "Method": "ChangeStatusOfPolicy",
+    "RelativePath": "api/Policy/ChangeStatusOfPolicy",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "policyId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.PolicyController",
+    "Method": "DownLoadFile",
+    "RelativePath": "api/Policy/DownLoadFile",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fileId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.PolicyController",
+    "Method": "GetAllPolicies",
+    "RelativePath": "api/Policy/GetAllPolicies",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.PolicyController",
+    "Method": "GetPolicyDetails",
+    "RelativePath": "api/Policy/GetPolicyDetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "policyId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.PolicyController",
+    "Method": "Resubmit",
+    "RelativePath": "api/Policy/Resubmit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "policyId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "clientName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "clientType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "emirate",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "hasCOC",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "hasVatRegister",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "inceptionDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "offerReference",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "quotedCategories",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "tradeLicenceExpire",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "tradeLicenceNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "vatNumberOrTRN",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CensusFile",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "ConfirmedQuote",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "TradelicenceCopy",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "VATCertificate",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "COC",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SME_Portal.Controllers.PolicyController",
+    "Method": "UpdatePolicyConfirmation",
+    "RelativePath": "api/Policy/UpdatePolicyConfirmation",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UpdatePolicyConfirmation",
+        "Type": "SME_Portal.Dtos.Policy.UpdatePolicyConfirmationDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

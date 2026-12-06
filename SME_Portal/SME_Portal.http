@@ -1,0 +1,6 @@
+@SME_Portal_HostAddress = http://localhost:5215
+
+GET {{SME_Portal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

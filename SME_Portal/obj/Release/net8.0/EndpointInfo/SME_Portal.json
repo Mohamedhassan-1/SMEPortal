@@ -1,0 +1,1413 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "SME_Portal",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Authenticate/Register": {
+      "post": {
+        "tags": [
+          "Authenticate"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.RegisterDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.RegisterDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.RegisterDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Authenticate/SendCode": {
+      "post": {
+        "tags": [
+          "Authenticate"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.GetCodeDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.GetCodeDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.GetCodeDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Authenticate/Login": {
+      "post": {
+        "tags": [
+          "Authenticate"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.LoginDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.LoginDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.LoginDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Authenticate/VerifyUser": {
+      "post": {
+        "tags": [
+          "Authenticate"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.VerifyUserDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.VerifyUserDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.VerifyUserDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Authenticate/forgot-password": {
+      "post": {
+        "tags": [
+          "Authenticate"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.ForgotPasswordDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.ForgotPasswordDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.ForgotPasswordDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Authenticate/reset-password": {
+      "post": {
+        "tags": [
+          "Authenticate"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.ResetPasswordDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.ResetPasswordDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.ResetPasswordDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Authenticate/ViewAllUsers": {
+      "get": {
+        "tags": [
+          "Authenticate"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Authenticate/GetCustomerById": {
+      "get": {
+        "tags": [
+          "Authenticate"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Authenticate/UpdateUserInfo": {
+      "post": {
+        "tags": [
+          "Authenticate"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.UserUpdateDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.UserUpdateDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.User.UserUpdateDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Authenticate/Logout": {
+      "post": {
+        "tags": [
+          "Authenticate"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Authenticate/GetAllUnderWriter": {
+      "get": {
+        "tags": [
+          "Authenticate"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Census/DownloadCensusList": {
+      "get": {
+        "tags": [
+          "Census"
+        ],
+        "parameters": [
+          {
+            "name": "PolicyCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Census/GetCensusList": {
+      "get": {
+        "tags": [
+          "Census"
+        ],
+        "parameters": [
+          {
+            "name": "PolicyCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Client/GetAll": {
+      "post": {
+        "tags": [
+          "Client"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Endorsement/AddEndorsement": {
+      "post": {
+        "tags": [
+          "Endorsement"
+        ],
+        "parameters": [
+          {
+            "name": "PolicyCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "file": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Endorsement/RemoveEndorsement": {
+      "post": {
+        "tags": [
+          "Endorsement"
+        ],
+        "parameters": [
+          {
+            "name": "PolicyCode",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "file": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Endorsement/GetEndorsementRequests": {
+      "get": {
+        "tags": [
+          "Endorsement"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Endorsement/GetEndorsementDetails": {
+      "get": {
+        "tags": [
+          "Endorsement"
+        ],
+        "parameters": [
+          {
+            "name": "EndorsementId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Endorsement/ChangeStatusOfEndorsement": {
+      "put": {
+        "tags": [
+          "Endorsement"
+        ],
+        "parameters": [
+          {
+            "name": "EndorsementId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/SME_Portal.Models.Enums.EndrosmentStatus"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Endorsement/AssignUnderWriterToEndrosment": {
+      "post": {
+        "tags": [
+          "Endorsement"
+        ],
+        "parameters": [
+          {
+            "name": "UserId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "EndorsementId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Endorsement/Resubmit": {
+      "post": {
+        "tags": [
+          "Endorsement"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "EndrosmentId": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "EndorsementType": {
+                    "$ref": "#/components/schemas/SME_Portal.Models.Enums.EndorsementType"
+                  },
+                  "CensusFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "EndrosmentId": {
+                  "style": "form"
+                },
+                "EndorsementType": {
+                  "style": "form"
+                },
+                "CensusFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Message/SendMessage": {
+      "post": {
+        "tags": [
+          "Message"
+        ],
+        "parameters": [
+          {
+            "name": "PolicyId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Message",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "isErrorCorrectionMessage",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "AttachFile": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "AttachFile": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Message/GetAttachFile": {
+      "get": {
+        "tags": [
+          "Message"
+        ],
+        "parameters": [
+          {
+            "name": "MessageId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Policy/UpdatePolicyConfirmation": {
+      "put": {
+        "tags": [
+          "Policy"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.Policy.UpdatePolicyConfirmationDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.Policy.UpdatePolicyConfirmationDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.Policy.UpdatePolicyConfirmationDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Policy/AddNewPolicyConfirmation": {
+      "post": {
+        "tags": [
+          "Policy"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.Policy.AddNewPolicyConfirmationDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.Policy.AddNewPolicyConfirmationDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SME_Portal.Dtos.Policy.AddNewPolicyConfirmationDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Policy/AddFilesInPolicy": {
+      "post": {
+        "tags": [
+          "Policy"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "policyId": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "CensusFile": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "ConfirmedQuote": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "TradelicenceCopy": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "VATCertificate": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "COC": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "policyId": {
+                  "style": "form"
+                },
+                "CensusFile": {
+                  "style": "form"
+                },
+                "ConfirmedQuote": {
+                  "style": "form"
+                },
+                "TradelicenceCopy": {
+                  "style": "form"
+                },
+                "VATCertificate": {
+                  "style": "form"
+                },
+                "COC": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Policy/GetPolicyDetails": {
+      "get": {
+        "tags": [
+          "Policy"
+        ],
+        "parameters": [
+          {
+            "name": "policyId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Policy/ChangeStatusOfPolicy": {
+      "put": {
+        "tags": [
+          "Policy"
+        ],
+        "parameters": [
+          {
+            "name": "policyId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/SME_Portal.Models.Enums.PolicyStatus"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Policy/GetAllPolicies": {
+      "get": {
+        "tags": [
+          "Policy"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Policy/DownLoadFile": {
+      "get": {
+        "tags": [
+          "Policy"
+        ],
+        "parameters": [
+          {
+            "name": "fileId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Policy/AssignUnderWriterToPolicy": {
+      "post": {
+        "tags": [
+          "Policy"
+        ],
+        "parameters": [
+          {
+            "name": "UserId",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "policyId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Policy/Resubmit": {
+      "post": {
+        "tags": [
+          "Policy"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "policyId": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "clientName": {
+                    "type": "string"
+                  },
+                  "clientType": {
+                    "$ref": "#/components/schemas/SME_Portal.Models.Enums.ClientType"
+                  },
+                  "emirate": {
+                    "$ref": "#/components/schemas/SME_Portal.Models.Enums.Emirate"
+                  },
+                  "hasCOC": {
+                    "type": "boolean"
+                  },
+                  "hasVatRegister": {
+                    "type": "boolean"
+                  },
+                  "inceptionDate": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "offerReference": {
+                    "type": "string"
+                  },
+                  "quotedCategories": {
+                    "type": "string"
+                  },
+                  "tradeLicenceExpire": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "tradeLicenceNumber": {
+                    "type": "string"
+                  },
+                  "vatNumberOrTRN": {
+                    "type": "string"
+                  },
+                  "CensusFile": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "ConfirmedQuote": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "TradelicenceCopy": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "VATCertificate": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "COC": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "policyId": {
+                  "style": "form"
+                },
+                "clientName": {
+                  "style": "form"
+                },
+                "clientType": {
+                  "style": "form"
+                },
+                "emirate": {
+                  "style": "form"
+                },
+                "hasCOC": {
+                  "style": "form"
+                },
+                "hasVatRegister": {
+                  "style": "form"
+                },
+                "inceptionDate": {
+                  "style": "form"
+                },
+                "offerReference": {
+                  "style": "form"
+                },
+                "quotedCategories": {
+                  "style": "form"
+                },
+                "tradeLicenceExpire": {
+                  "style": "form"
+                },
+                "tradeLicenceNumber": {
+                  "style": "form"
+                },
+                "vatNumberOrTRN": {
+                  "style": "form"
+                },
+                "CensusFile": {
+                  "style": "form"
+                },
+                "ConfirmedQuote": {
+                  "style": "form"
+                },
+                "TradelicenceCopy": {
+                  "style": "form"
+                },
+                "VATCertificate": {
+                  "style": "form"
+                },
+                "COC": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "SME_Portal.Dtos.Policy.AddNewPolicyConfirmationDto": {
+        "type": "object",
+        "properties": {
+          "clientId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "hasVatRegister": {
+            "type": "boolean"
+          },
+          "vatNumberOrTRN": {
+            "type": "string",
+            "nullable": true
+          },
+          "offerReference": {
+            "type": "string",
+            "nullable": true
+          },
+          "inceptionDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "hasCOC": {
+            "type": "boolean"
+          },
+          "clientName": {
+            "type": "string",
+            "nullable": true
+          },
+          "clientType": {
+            "$ref": "#/components/schemas/SME_Portal.Models.Enums.ClientType"
+          },
+          "tradeLicenceNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "tradeLicenceExpire": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "emirate": {
+            "$ref": "#/components/schemas/SME_Portal.Models.Enums.Emirate"
+          },
+          "isNewClient": {
+            "type": "boolean"
+          },
+          "quotedCategories": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SME_Portal.Dtos.Policy.UpdatePolicyConfirmationDto": {
+        "type": "object",
+        "properties": {
+          "policyId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "clientName": {
+            "type": "string",
+            "nullable": true
+          },
+          "clientType": {
+            "$ref": "#/components/schemas/SME_Portal.Models.Enums.ClientType"
+          },
+          "emirate": {
+            "$ref": "#/components/schemas/SME_Portal.Models.Enums.Emirate"
+          },
+          "hasCOC": {
+            "type": "boolean"
+          },
+          "hasVatRegister": {
+            "type": "boolean"
+          },
+          "inceptionDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "offerReference": {
+            "type": "string",
+            "nullable": true
+          },
+          "quotedCategories": {
+            "type": "string",
+            "nullable": true
+          },
+          "tradeLicenceExpire": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "tradeLicenceNumber": {
+            "type": "string",
+            "nullable": true
+          },
+          "vatNumberOrTRN": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SME_Portal.Dtos.User.ForgotPasswordDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SME_Portal.Dtos.User.GetCodeDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          },
+          "purpose": {
+            "$ref": "#/components/schemas/SME_Portal.Models.Enums.CodePurpose"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SME_Portal.Dtos.User.LoginDto": {
+        "required": [
+          "email",
+          "password"
+        ],
+        "type": "object",
+        "properties": {
+          "email": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "password": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SME_Portal.Dtos.User.RegisterDto": {
+        "required": [
+          "dateOfBirth",
+          "email",
+          "firstName",
+          "gender",
+          "lastName",
+          "password",
+          "phoneNumber",
+          "role"
+        ],
+        "type": "object",
+        "properties": {
+          "firstName": {
+            "maxLength": 50,
+            "minLength": 2,
+            "type": "string"
+          },
+          "lastName": {
+            "maxLength": 50,
+            "minLength": 2,
+            "type": "string"
+          },
+          "email": {
+            "minLength": 1,
+            "type": "string",
+            "format": "email"
+          },
+          "password": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "gender": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "phoneNumber": {
+            "minLength": 1,
+            "type": "string",
+            "format": "tel"
+          },
+          "role": {
+            "$ref": "#/components/schemas/SME_Portal.Models.Enums.Roles"
+          },
+          "dateOfBirth": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SME_Portal.Dtos.User.ResetPasswordDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "code": {
+            "type": "string",
+            "nullable": true
+          },
+          "newPassword": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SME_Portal.Dtos.User.UserUpdateDTO": {
+        "required": [
+          "confirmNewPassword",
+          "currentPassword",
+          "dateOfBirth",
+          "email",
+          "firstName",
+          "gender",
+          "lastName",
+          "newPassword",
+          "phoneNumber",
+          "role",
+          "userId",
+          "userName"
+        ],
+        "type": "object",
+        "properties": {
+          "userName": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "userId": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "email": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "currentPassword": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "newPassword": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "confirmNewPassword": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "firstName": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "lastName": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "phoneNumber": {
+            "minLength": 1,
+            "type": "string",
+            "format": "tel"
+          },
+          "gender": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "role": {
+            "$ref": "#/components/schemas/SME_Portal.Models.Enums.Roles"
+          },
+          "dateOfBirth": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SME_Portal.Dtos.User.VerifyUserDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "code": {
+            "type": "string",
+            "nullable": true
+          },
+          "purpose": {
+            "$ref": "#/components/schemas/SME_Portal.Models.Enums.CodePurpose"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SME_Portal.Models.Enums.ClientType": {
+        "enum": [
+          0,
+          1,
+          2
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "SME_Portal.Models.Enums.CodePurpose": {
+        "enum": [
+          1,
+          2
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "SME_Portal.Models.Enums.Emirate": {
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "SME_Portal.Models.Enums.EndorsementType": {
+        "enum": [
+          0,
+          1
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "SME_Portal.Models.Enums.EndrosmentStatus": {
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "SME_Portal.Models.Enums.PolicyStatus": {
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "SME_Portal.Models.Enums.Roles": {
+        "enum": [
+          0,
+          1,
+          2
+        ],
+        "type": "integer",
+        "format": "int32"
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "Authenticate"
+    },
+    {
+      "name": "Census"
+    },
+    {
+      "name": "Client"
+    },
+    {
+      "name": "Endorsement"
+    },
+    {
+      "name": "Message"
+    },
+    {
+      "name": "Policy"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\SME_Portal\\SME_Portal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|g:\\sme_portal\\sme_portal\\sme_portal\\services\\endorsementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|solutionrelative:sme_portal\\services\\endorsementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|g:\\sme_portal\\sme_portal\\sme_portal\\controllers\\endorsementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|solutionrelative:sme_portal\\controllers\\endorsementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|g:\\sme_portal\\sme_portal\\sme_portal\\helpers\\membersheetvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|solutionrelative:sme_portal\\helpers\\membersheetvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|g:\\sme_portal\\sme_portal\\sme_portal\\controllers\\censuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|solutionrelative:sme_portal\\controllers\\censuscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|g:\\sme_portal\\sme_portal\\sme_portal\\services\\policyservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|solutionrelative:sme_portal\\services\\policyservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|g:\\sme_portal\\sme_portal\\sme_portal\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|solutionrelative:sme_portal\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|g:\\sme_portal\\sme_portal\\sme_portal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735403BA-369D-4C50-835C-A52EE516F0B4}|SME_Portal\\SME_Portal.csproj|solutionrelative:sme_portal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EndorsementService.cs",
+              "DocumentMoniker": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Services\\EndorsementService.cs",
+              "RelativeDocumentMoniker": "SME_Portal\\Services\\EndorsementService.cs",
+              "ToolTip": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Services\\EndorsementService.cs",
+              "RelativeToolTip": "SME_Portal\\Services\\EndorsementService.cs",
+              "ViewState": "AgIAAAQBAAAAAAAAAAAewHUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:30:08.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EndorsementController.cs",
+              "DocumentMoniker": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Controllers\\EndorsementController.cs",
+              "RelativeDocumentMoniker": "SME_Portal\\Controllers\\EndorsementController.cs",
+              "ToolTip": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Controllers\\EndorsementController.cs",
+              "RelativeToolTip": "SME_Portal\\Controllers\\EndorsementController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:30:04.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MemberSheetValidator.cs",
+              "DocumentMoniker": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Helpers\\MemberSheetValidator.cs",
+              "RelativeDocumentMoniker": "SME_Portal\\Helpers\\MemberSheetValidator.cs",
+              "ToolTip": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Helpers\\MemberSheetValidator.cs",
+              "RelativeToolTip": "SME_Portal\\Helpers\\MemberSheetValidator.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:29:26.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CensusController.cs",
+              "DocumentMoniker": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Controllers\\CensusController.cs",
+              "RelativeDocumentMoniker": "SME_Portal\\Controllers\\CensusController.cs",
+              "ToolTip": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Controllers\\CensusController.cs",
+              "RelativeToolTip": "SME_Portal\\Controllers\\CensusController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:29:18.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Program.cs",
+              "RelativeDocumentMoniker": "SME_Portal\\Program.cs",
+              "ToolTip": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Program.cs",
+              "RelativeToolTip": "SME_Portal\\Program.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAAAMIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:02:44.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PolicyServices.cs",
+              "DocumentMoniker": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Services\\PolicyServices.cs",
+              "RelativeDocumentMoniker": "SME_Portal\\Services\\PolicyServices.cs",
+              "ToolTip": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Services\\PolicyServices.cs",
+              "RelativeToolTip": "SME_Portal\\Services\\PolicyServices.cs",
+              "ViewState": "AgIAAAwDAAAAAAAAAAAewMkCAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T08:00:05.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PolicyController.cs",
+              "DocumentMoniker": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Controllers\\PolicyController.cs",
+              "RelativeDocumentMoniker": "SME_Portal\\Controllers\\PolicyController.cs",
+              "ToolTip": "G:\\SME_Portal\\SME_Portal\\SME_Portal\\Controllers\\PolicyController.cs",
+              "RelativeToolTip": "SME_Portal\\Controllers\\PolicyController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:56:33.184Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
