@@ -275,7 +275,7 @@ namespace SME_Portal.Services
                 var Census = _context.Census.IgnoreQueryFilters().Where(o => o.EndorsementId == EndorsementId).ToList();
                 Census.ForEach(o => o.Status = status);
                 if (endro.EndorsementType == EndorsementType.Remove && status == EndrosmentStatus.Approved)
-                    Census.ForEach(o => o.IsDeleted = true);
+                    Census.ForEach(o => o.IsDeleted = true); 
             }
             await _context.SaveChangesAsync();
 
